@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "74273539552",
+    "project_id": "app-giay-dep",
+    "storage_bucket": "app-giay-dep.appspot.com"
+  },
+  "client": [
+    
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:74273539552:android:623ffcad3a35f73403d785",
+        "android_client_info": {
+          "package_name": "com.giaydep.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsg9qn2VbPdYfqQh9MxmtThQkYtHwIWoU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
